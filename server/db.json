@@ -1,0 +1,45 @@
+{
+  "tasks": [
+    {
+      "id": "1",
+      "title": "Task updated",
+      "description": "Description 1"
+    },
+    {
+      "id": "2",
+      "title": "Task 2dd",
+      "description": "Description 2"
+    },
+    {
+      "title": "docs up",
+      "description": "docs upp",
+      "id": "AUtoFEMpV_Q"
+    },
+    {
+      "title": "dics",
+      "description": "docs des",
+      "id": "5S5PdWkPGbY"
+    },
+    {
+      "title": "title",
+      "description": "desc",
+      "id": "9csU8SGoGy0"
+    },
+    {
+      "title": "neraja65@gmail.com",
+      "description": "sa",
+      "id": "DX9wFXehdMs"
+    },
+    {
+      "title": "neeraja",
+      "description": "sampath",
+      "id": "kyGQ2w5Twag"
+    },
+    {
+      "title": "dssdds",
+      "description": "sasas",
+      "id": "Re1ktCdIK5s"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
